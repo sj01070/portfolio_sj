@@ -1,0 +1,13 @@
+/* 전체 페이지 텍스트 드래그 및 선택 방지 */
+* {
+  -webkit-user-select: none !important;
+  -moz-user-select: none !important;
+  -ms-user-select: none !important;
+  user-select: none !important;
+}
+
+/* 이미지: 클릭(링크/확대)은 허용하고, 드래그 및 모바일 저장만 방지 */
+img {
+  -webkit-user-drag: none !important;
+  -webkit-touch-callout: none !important;
+}
