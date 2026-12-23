@@ -1,0 +1,19 @@
+# OpenAI (ChatGPT 학습 봇 차단)
+User-agent: GPTBot
+Disallow: /
+
+# Google (Gemini 등 AI 모델 학습 거부 - 일반 구글 검색 노출은 유지됨)
+User-agent: Google-Extended
+Disallow: /
+
+# Anthropic (Claude 학습 봇 차단)
+User-agent: ClaudeBot
+Disallow: /
+
+# Apple (애플 파운데이션 모델 학습 거부)
+User-agent: Applebot-Extended
+Disallow: /
+
+# Common Crawl (오픈소스 AI 데이터셋 수집 봇 차단)
+User-agent: CCBot
+Disallow: /
